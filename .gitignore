@@ -1,3 +1,7 @@
+# O .gitignore não impede a criação do arquivo .class, nem o apaga do seu computador. Apenas evita que o Git versione esse arquivo, desde que ele ainda não esteja sendo rastreado.
+
+# O asterisco significa que queremos ignorar qualquer arquivo terminado em .class, independentemente do nome.
+
 # Arquivos gerados pela compilação Java
 *.class
 
